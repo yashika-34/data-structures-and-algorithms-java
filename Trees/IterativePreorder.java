@@ -1,30 +1,38 @@
-class IterativePreorder { 
-    class Node {
+import java.util.*;
+public class IterativePreorder {
+    static class TreeNode {
         int val;
-        List<Node> children;
+        TreeNode left;
+        TreeNode right;
 
-        Node(int val) {
-            this.val = val;
-            this.children = new ArrayList<>();
+        TreeNode(int x) {
+            val = x;
         }
-    }      
-static void iterativePreorder(Node root) {
+    }
 
-        if (root == null) {
-            return;
-        }
+    public List<Integer> preorderTraversal(TreeNode root) {
+        List<Integer> result = new ArrayList<>();
+        if (root == null) return result;
 
-        LinkedList<Node> stack = new LinkedList<>();
+        Stack<TreeNode> stack = new Stack<>();
         stack.push(root);
 
         while (!stack.isEmpty()) {
-            Node current = stack.pop();
-            System.out.print(current.val + " ");
+            TreeNode node = stack.pop();
+            result.add(node.val);
 
-            // Push children to the stack in reverse order
-            for (int i = current.children.size() - 1; i >= 0; i--) {
-                stack.push(current.children.get(i));
-            }
+            if (node.right != null) stack.push(node.right);
+            if (node.left != null) stack.push(node.left);
         }
+
+        return result;
+    }
+
+    public static void main(String[] args) {
+        IterativePreorder solver = new IterativePreorder();
+        TreeNode root = new TreeNode(1);
+        root.right = new TreeNode(2);
+        root.right.left = new TreeNode(3);
+        System.out.println("Preorder (Expected: [1, 2, 3]): " + solver.preorderTraversal(root));
     }
 }

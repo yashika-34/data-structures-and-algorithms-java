@@ -2,7 +2,7 @@
 
 <p align="center">
   <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java" />
-  <img src="https://img.shields.io/badge/Implemented%20Files-135-brightgreen?style=for-the-badge" alt="Implemented Files" />
+  <img src="https://img.shields.io/badge/Problems%20Solved-147-brightgreen?style=for-the-badge" alt="Problems Solved" />
   <img src="https://img.shields.io/badge/LeetCode%20Solved-92-FFA116?style=for-the-badge&logo=leetcode&logoColor=white" alt="LeetCode Solved" />
   <img src="https://img.shields.io/badge/Topics-10-blue?style=for-the-badge" alt="Topics" />
   <img src="https://img.shields.io/badge/Architecture-Modular%20Guides-purple?style=for-the-badge" alt="Modular Architecture" />
@@ -22,7 +22,7 @@ Every core topic folder contains its own dedicated technical study guide and pro
 |:---|:---:|:---:|:---:|:---|
 | 📦 **Arrays** | [`Arrays/`](./Arrays) | 51 | [📖 View Documentation](./Arrays/README.md) | Two Pointers, Sliding Window, Prefix Sums, Kadane's |
 | 🔗 **Linked Lists** | [`LinkedList/`](./LinkedList) | 15 | [📖 View Documentation](./LinkedList/README.md) | Floyd's Cycle, k-Group Reversal, Merging & Two Pointers |
-| 🌳 **Trees & Graphs** | [`Trees/`](./Trees) | 30 *(18 implemented, 12 placeholders)* | [📖 View Documentation](./Trees/README.md) | DFS/BFS Traversals, Iterative Traversals, LCA, BST, Islands |
+| 🌳 **Trees & Graphs** | [`Trees/`](./Trees) | 30 | [📖 View Documentation](./Trees/README.md) | DFS/BFS Traversals, Iterative Traversals, LCA, BST, Islands |
 | 🔤 **Strings** | [`Strings/`](./Strings) | 13 | [📖 View Documentation](./Strings/README.md) | Anagrams, String Parsing, Sliding Window, Palindromes |
 | 📚 **Stack** | [`Stack/`](./Stack) | 10 | [📖 View Documentation](./Stack/README.md) | Monotonic Stack, Infix/Postfix, Bracket Matching, Stock Span |
 | 🚶‍♂️ **Queue** | [`Queue/`](./Queue) | 9 | [📖 View Documentation](./Queue/README.md) | FIFO Operations, Circular Arrays, Sliding Window, Stream Processing |
@@ -31,7 +31,7 @@ Every core topic folder contains its own dedicated technical study guide and pro
 | 🧠 **Dynamic Programming** | [`Dynamic Programming/`](./Dynamic%20Programming) | 3 | *In Progress* | Memoization, Tabulation, Climbing Stairs, Frog Jump |
 | 🗄️ **Database** | [`Database/`](./Database) | 1 | [📖 View Query](./Database/DuplicateEmails.sql) | SQL Aggregation & Grouping |
 | 🌐 **Root (Graphs)** | [`alien_dictionary.java`](./alien_dictionary.java) | 1 | - | Topological Sort (Kahn's Algorithm) |
-| **Total** | | **147** *(135 implemented)* | **8 Topic Guides** | |
+| **Total** | | **147** | **8 Topic Guides** | |
 
 ---
 
@@ -56,7 +56,7 @@ Each topic folder includes a standalone technical guide containing theory, core 
 data-structures-and-algorithms-java/
 ├── Arrays/               # 51 problems + README.md (Two Pointers, Prefix Sums, Kadane's, Sliding Window)
 ├── LinkedList/           # 15 files    + README.md (Cycle Detection, Reversals, Rotations)
-├── Trees/                # 30 files    + README.md (18 implemented + 12 placeholders; DFS/BFS, BST, Grid DFS)
+├── Trees/                # 30 problems + README.md (DFS/BFS, Iterative Traversals, BST, Grid DFS)
 ├── Strings/              # 13 problems + README.md (Anagrams, Palindromes, Sliding Window, Character Replacement)
 ├── Stack/                # 10 problems + README.md (Monotonic Stack, Infix/Postfix, Stock Span)
 ├── Queue/                # 9 problems  + README.md (FIFO, Sliding Window, Queue via Stacks)
@@ -157,41 +157,41 @@ data-structures-and-algorithms-java/
 </details>
 
 <details open>
-<summary><b>🌳 Binary Trees & Graphs (30 Files: 18 Implemented, 12 Placeholders) — <a href="Trees/README.md">View Topic Guide</a></b></summary>
+<summary><b>🌳 Binary Trees & Graphs (30 Solutions) — <a href="Trees/README.md">View Topic Guide</a></b></summary>
 <br>
 
-| Problem / File | Concept / LeetCode Equivalent | Status |
-|---|---|:---:|
-| [`TreeNode.java`](Trees/TreeNode.java) | Binary Tree Node class definition | Implemented |
-| [`Main.java`](Trees/Main.java) | Tree construction & Traversal Drivers | Implemented |
-| [`InorderTraversal.java`](Trees/InorderTraversal.java) | LeetCode 94: Binary Tree Inorder Traversal | Implemented |
-| [`PostorderTraversal.java`](Trees/PostorderTraversal.java) | LeetCode 145: Binary Tree Postorder Traversal | Implemented |
-| [`IterativePreorder.java`](Trees/IterativePreorder.java) | Iterative N-ary Tree Preorder Traversal | Implemented |
-| [`MaximumDepthOfTree.java`](Trees/MaximumDepthOfTree.java) | LeetCode 104: Maximum Depth of Binary Tree | Implemented |
-| [`MaxPathSum.java`](Trees/MaxPathSum.java) | LeetCode 124: Binary Tree Maximum Path Sum | Implemented |
-| [`LowestCommonAncestor.java`](Trees/LowestCommonAncestor.java) | LeetCode 236: Lowest Common Ancestor (LCA) | Implemented |
-| [`TotalNumberNodes.java`](Trees/TotalNumberNodes.java) | Count Total Nodes in a Binary Tree | Implemented |
-| [`NumberofLeafNodes.java`](Trees/NumberofLeafNodes.java) | Count Leaf Nodes in a Binary Tree | Implemented |
-| [`KthSmallestBST.java`](Trees/KthSmallestBST.java) | LeetCode 230: Kth Smallest Element in a BST | Implemented |
-| [`DeleteNodeBST.java`](Trees/DeleteNodeBST.java) | LeetCode 450: Delete Node in a BST | Implemented |
-| [`SearchBST.java`](Trees/SearchBST.java) | LeetCode 700: Search in a Binary Search Tree | Implemented |
-| [`NaryTreePreorder.java`](Trees/NaryTreePreorder.java) | LeetCode 589: N-ary Tree Preorder Traversal | Implemented |
-| [`NaryTreeLevelOrder.java`](Trees/NaryTreeLevelOrder.java) | LeetCode 429: N-ary Tree Level Order Traversal | Implemented |
-| [`NumberOfIslands.java`](Trees/NumberOfIslands.java) | LeetCode 200: Number of Islands (Grid DFS) | Implemented |
-| [`NumberOfProvinces.java`](Trees/NumberOfProvinces.java) | LeetCode 547: Number of Provinces (Graph DFS) | Implemented |
-| [`NumWaysSameBST.java`](Trees/NumWaysSameBST.java) | LeetCode 1569: Number of Ways to Reorder Array to Get Same BST | Implemented |
-| [`BalancedBinaryTree.java`](Trees/BalancedBinaryTree.java) | LeetCode 110: Balanced Binary Tree | Placeholder |
-| [`DiametreOFBinaryTree.java`](Trees/DiametreOFBinaryTree.java) | LeetCode 543: Diameter of Binary Tree | Placeholder |
-| [`InvertTree.java`](Trees/InvertTree.java) | LeetCode 226: Invert Binary Tree | Placeholder |
-| [`iterativeInorder.java`](Trees/iterativeInorder.java) | LeetCode 94: Iterative Binary Tree Inorder Traversal | Placeholder |
-| [`iterativePostorder.java`](Trees/iterativePostorder.java) | LeetCode 145: Iterative Binary Tree Postorder Traversal | Placeholder |
-| [`SameTree.java`](Trees/SameTree.java) | LeetCode 100: Same Tree | Placeholder |
-| [`SymmetricTree.java`](Trees/SymmetricTree.java) | LeetCode 101: Symmetric Tree | Placeholder |
-| [`SearchAnElement.java`](Trees/SearchAnElement.java) | Search an Element in a Binary Tree | Placeholder |
-| [`maxElement.java`](Trees/maxElement.java) | Maximum Element in a Binary Tree | Placeholder |
-| [`MaxElementAtLevel.java`](Trees/MaxElementAtLevel.java) | Maximum Element at Each Level | Placeholder |
-| [`MinElementAtLevel.java`](Trees/MinElementAtLevel.java) | Minimum Element at Each Level | Placeholder |
-| [`SumofLeafNodes.java`](Trees/SumofLeafNodes.java) | Sum of Leaf Nodes | Placeholder |
+| Problem / File | Concept / LeetCode Equivalent |
+|---|---|
+| [`TreeNode.java`](Trees/TreeNode.java) | Binary Tree Node class definition |
+| [`Main.java`](Trees/Main.java) | Tree construction & Traversal Drivers |
+| [`InorderTraversal.java`](Trees/InorderTraversal.java) | LeetCode 94: Binary Tree Inorder Traversal |
+| [`iterativeInorder.java`](Trees/iterativeInorder.java) | LeetCode 94: Iterative Binary Tree Inorder Traversal |
+| [`PostorderTraversal.java`](Trees/PostorderTraversal.java) | LeetCode 145: Binary Tree Postorder Traversal |
+| [`iterativePostorder.java`](Trees/iterativePostorder.java) | LeetCode 145: Iterative Binary Tree Postorder Traversal |
+| [`IterativePreorder.java`](Trees/IterativePreorder.java) | Iterative N-ary Tree Preorder Traversal |
+| [`MaximumDepthOfTree.java`](Trees/MaximumDepthOfTree.java) | LeetCode 104: Maximum Depth of Binary Tree |
+| [`BalancedBinaryTree.java`](Trees/BalancedBinaryTree.java) | LeetCode 110: Balanced Binary Tree |
+| [`DiametreOFBinaryTree.java`](Trees/DiametreOFBinaryTree.java) | LeetCode 543: Diameter of Binary Tree |
+| [`InvertTree.java`](Trees/InvertTree.java) | LeetCode 226: Invert Binary Tree |
+| [`SameTree.java`](Trees/SameTree.java) | LeetCode 100: Same Tree |
+| [`SymmetricTree.java`](Trees/SymmetricTree.java) | LeetCode 101: Symmetric Tree |
+| [`MaxPathSum.java`](Trees/MaxPathSum.java) | LeetCode 124: Binary Tree Maximum Path Sum |
+| [`LowestCommonAncestor.java`](Trees/LowestCommonAncestor.java) | LeetCode 236: Lowest Common Ancestor (LCA) |
+| [`TotalNumberNodes.java`](Trees/TotalNumberNodes.java) | Count Total Nodes in a Binary Tree |
+| [`NumberofLeafNodes.java`](Trees/NumberofLeafNodes.java) | Count Leaf Nodes in a Binary Tree |
+| [`SumofLeafNodes.java`](Trees/SumofLeafNodes.java) | Sum of Leaf Nodes in a Binary Tree |
+| [`SearchAnElement.java`](Trees/SearchAnElement.java) | Search an Element in a Binary Tree |
+| [`maxElement.java`](Trees/maxElement.java) | Maximum Element in a Binary Tree |
+| [`MaxElementAtLevel.java`](Trees/MaxElementAtLevel.java) | Maximum Element at a Given Level |
+| [`MinElementAtLevel.java`](Trees/MinElementAtLevel.java) | Minimum Element at a Given Level |
+| [`KthSmallestBST.java`](Trees/KthSmallestBST.java) | LeetCode 230: Kth Smallest Element in a BST |
+| [`DeleteNodeBST.java`](Trees/DeleteNodeBST.java) | LeetCode 450: Delete Node in a BST |
+| [`SearchBST.java`](Trees/SearchBST.java) | LeetCode 700: Search in a Binary Search Tree |
+| [`NaryTreePreorder.java`](Trees/NaryTreePreorder.java) | LeetCode 589: N-ary Tree Preorder Traversal |
+| [`NaryTreeLevelOrder.java`](Trees/NaryTreeLevelOrder.java) | LeetCode 429: N-ary Tree Level Order Traversal |
+| [`NumberOfIslands.java`](Trees/NumberOfIslands.java) | LeetCode 200: Number of Islands (Grid DFS) |
+| [`NumberOfProvinces.java`](Trees/NumberOfProvinces.java) | LeetCode 547: Number of Provinces (Graph DFS) |
+| [`NumWaysSameBST.java`](Trees/NumWaysSameBST.java) | LeetCode 1569: Number of Ways to Reorder Array to Get Same BST |
 
 </details>
 
