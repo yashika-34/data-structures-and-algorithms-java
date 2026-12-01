@@ -2,34 +2,36 @@
 
 <p align="center">
   <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java" />
-  <img src="https://img.shields.io/badge/Problems%20Solved-129-brightgreen?style=for-the-badge" alt="Problems Solved" />
+  <img src="https://img.shields.io/badge/Implemented%20Files-135-brightgreen?style=for-the-badge" alt="Implemented Files" />
   <img src="https://img.shields.io/badge/LeetCode%20Solved-92-FFA116?style=for-the-badge&logo=leetcode&logoColor=white" alt="LeetCode Solved" />
-  <img src="https://img.shields.io/badge/Topics-9-blue?style=for-the-badge" alt="Topics" />
+  <img src="https://img.shields.io/badge/Topics-10-blue?style=for-the-badge" alt="Topics" />
   <img src="https://img.shields.io/badge/Architecture-Modular%20Guides-purple?style=for-the-badge" alt="Modular Architecture" />
   <img src="https://img.shields.io/badge/License-MIT-yellow?style=for-the-badge" alt="License" />
   <img src="https://img.shields.io/badge/Status-Actively%20Practicing-orange?style=for-the-badge" alt="Status" />
 </p>
 
-A structured, well-organized repository of **Data Structures and Algorithms (DSA) solutions implemented in Java** (covering all LeetCode problems solved on [@yashikagarg448](https://leetcode.com/u/yashikagarg448/)). Built to develop strong problem-solving fundamentals, master core computer science concepts, and prepare for technical interviews.
+A structured, well-organized repository of **Data Structures and Algorithms (DSA) solutions implemented in Java** (covering LeetCode problems solved on [@yashikagarg448](https://leetcode.com/u/yashikagarg448/) alongside core DSA & GeeksforGeeks practice). Built to develop strong problem-solving fundamentals, master core computer science concepts, and prepare for technical interviews.
 
 ---
 
 ## 📊 Topics & Progress
 
-Every topic folder contains its own dedicated technical study guide and problem breakdown:
+Every core topic folder contains its own dedicated technical study guide and problem breakdown:
 
-| Topic | Directory | Problems Solved | Documentation | Key Highlights |
+| Topic | Directory | Files | Documentation | Key Highlights |
 |:---|:---:|:---:|:---:|:---|
 | 📦 **Arrays** | [`Arrays/`](./Arrays) | 51 | [📖 View Documentation](./Arrays/README.md) | Two Pointers, Sliding Window, Prefix Sums, Kadane's |
 | 🔗 **Linked Lists** | [`LinkedList/`](./LinkedList) | 15 | [📖 View Documentation](./LinkedList/README.md) | Floyd's Cycle, k-Group Reversal, Merging & Two Pointers |
-| 🌳 **Trees & Graphs** | [`Trees/`](./Trees) | 15 | [📖 View Documentation](./Trees/README.md) | DFS/BFS Traversals, LCA, BST Operations, Number of Islands |
+| 🌳 **Trees & Graphs** | [`Trees/`](./Trees) | 30 *(18 implemented, 12 placeholders)* | [📖 View Documentation](./Trees/README.md) | DFS/BFS Traversals, Iterative Traversals, LCA, BST, Islands |
 | 🔤 **Strings** | [`Strings/`](./Strings) | 13 | [📖 View Documentation](./Strings/README.md) | Anagrams, String Parsing, Sliding Window, Palindromes |
 | 📚 **Stack** | [`Stack/`](./Stack) | 10 | [📖 View Documentation](./Stack/README.md) | Monotonic Stack, Infix/Postfix, Bracket Matching, Stock Span |
 | 🚶‍♂️ **Queue** | [`Queue/`](./Queue) | 9 | [📖 View Documentation](./Queue/README.md) | FIFO Operations, Circular Arrays, Sliding Window, Stream Processing |
 | ⛰️ **Heaps** | [`heaps/`](./heaps) | 8 | [📖 View Documentation](./heaps/README.md) | Min/Max Heap, Heap Sort, Heapify, K Largest Elements |
 | 🔄 **Recursion** | [`recursion/`](./recursion) | 6 | [📖 View Documentation](./recursion/README.md) | Backtracking, N-Queens, Sudoku Solver, Subsets, Permutations |
+| 🧠 **Dynamic Programming** | [`Dynamic Programming/`](./Dynamic%20Programming) | 3 | *In Progress* | Memoization, Tabulation, Climbing Stairs, Frog Jump |
 | 🗄️ **Database** | [`Database/`](./Database) | 1 | [📖 View Query](./Database/DuplicateEmails.sql) | SQL Aggregation & Grouping |
-| **Total** | | **129** | **8 Comprehensive Guides** | **100% LeetCode Coverage** |
+| 🌐 **Root (Graphs)** | [`alien_dictionary.java`](./alien_dictionary.java) | 1 | - | Topological Sort (Kahn's Algorithm) |
+| **Total** | | **147** *(135 implemented)* | **8 Topic Guides** | |
 
 ---
 
@@ -42,7 +44,7 @@ Each topic folder includes a standalone technical guide containing theory, core 
 - [**📚 Stack Documentation**](./Stack/README.md): Array & Linked List stack implementations, monotonic stacks for Next Greater Element & Stock Span.
 - [**🚶‍♂️ Queue Documentation**](./Queue/README.md): Array & Linked List queues, sliding window first negative, and stream processing.
 - [**🔤 Strings Documentation**](./Strings/README.md): Character frequency arrays, `atoi` parsing, two-pointer palindromes, and sliding window.
-- [**🌳 Binary Trees Documentation**](./Trees/README.md): `TreeNode` structure, recursive DFS/BFS traversals, LCA, and BST operations.
+- [**🌳 Binary Trees & Graphs Documentation**](./Trees/README.md): `TreeNode` structure, recursive & iterative DFS/BFS traversals, node counts, LCA, and BST operations.
 - [**⛰️ Heaps Documentation**](./heaps/README.md): Complete binary tree array indexing, Min/Max Heap from scratch, and Heap Sort.
 - [**🔄 Recursion Documentation**](./recursion/README.md): State-space decision trees and standard backtracking templates (N-Queens, Sudoku).
 
@@ -52,16 +54,18 @@ Each topic folder includes a standalone technical guide containing theory, core 
 
 ```text
 data-structures-and-algorithms-java/
-├── Arrays/          # 51 problems + README.md (Two Pointers, Prefix Sums, Kadane's, Sliding Window)
-├── LinkedList/      # 15 problems + README.md (Cycle Detection, Reversals, Rotations)
-├── Trees/           # 15 problems + README.md (DFS/BFS Traversals, LCA, BST, Grid DFS)
-├── Strings/         # 13 problems + README.md (Anagrams, Palindromes, Sliding Window, Character Replacement)
-├── Stack/           # 10 problems + README.md (Monotonic Stack, Infix/Postfix, Stock Span)
-├── Queue/           # 9 problems  + README.md (FIFO, Sliding Window, Queue via Stacks)
-├── heaps/           # 8 problems  + README.md (Min/Max Heap, Heap Sort)
-├── recursion/       # 6 problems  + README.md (N-Queens, Sudoku, Subsets, Permutations)
-├── Database/        # 1 SQL query (LeetCode 182)
-└── README.md        # Main showcase & centralized problem index
+├── Arrays/               # 51 problems + README.md (Two Pointers, Prefix Sums, Kadane's, Sliding Window)
+├── LinkedList/           # 15 files    + README.md (Cycle Detection, Reversals, Rotations)
+├── Trees/                # 30 files    + README.md (18 implemented + 12 placeholders; DFS/BFS, BST, Grid DFS)
+├── Strings/              # 13 problems + README.md (Anagrams, Palindromes, Sliding Window, Character Replacement)
+├── Stack/                # 10 problems + README.md (Monotonic Stack, Infix/Postfix, Stock Span)
+├── Queue/                # 9 problems  + README.md (FIFO, Sliding Window, Queue via Stacks)
+├── heaps/                # 8 problems  + README.md (Min/Max Heap, Heap Sort)
+├── recursion/            # 6 problems  + README.md (N-Queens, Sudoku, Subsets, Permutations)
+├── Dynamic Programming/  # 3 problems  (Count Ways, Frog Jump, N-th Fibonacci)
+├── Database/             # 1 SQL query (LeetCode 182)
+├── alien_dictionary.java # Alien Dictionary (Topological Sort)
+└── README.md             # Main showcase & centralized problem index
 ```
 
 ---
@@ -87,6 +91,7 @@ data-structures-and-algorithms-java/
 | [`ContiguousArray.java`](Arrays/ContiguousArray.java) | LeetCode 525: Contiguous Array (Prefix Sum) |
 | [`FruitIntoBaskets.java`](Arrays/FruitIntoBaskets.java) | LeetCode 904: Fruit Into Baskets (Sliding Window) |
 | [`ProductOfArrayExceptSelf.java`](Arrays/ProductOfArrayExceptSelf.java) | LeetCode 238: Product of Array Except Self |
+| [`leetcodequestion238.java`](Arrays/leetcodequestion238.java) | LeetCode 238: Product of Array Except Self (Alternate Solution) |
 | [`SetMatrixZeroes.java`](Arrays/SetMatrixZeroes.java) | LeetCode 73: Set Matrix Zeroes |
 | [`FindPeakElement.java`](Arrays/FindPeakElement.java) | LeetCode 162: Find Peak Element (Binary Search) |
 | [`RotateArray.java`](Arrays/RotateArray.java) | LeetCode 189: Rotate Array (Reversal Algorithm) |
@@ -108,7 +113,7 @@ data-structures-and-algorithms-java/
 | [`Sqrt.java`](Arrays/Sqrt.java) | LeetCode 69: Sqrt(x) via Binary Search |
 | [`RotateImage.java`](Arrays/RotateImage.java) | LeetCode 48: Rotate Image / 90° Matrix Rotation |
 | [`MoveZeroes.java`](Arrays/MoveZeroes.java) | LeetCode 283: Move Zeroes (In-place) |
-| [`RemoveDuplicates.java`](RemoveDuplicates.java) | LeetCode 26: Remove Duplicates from Sorted Array |
+| [`RemoveDuplicates.java`](Arrays/RemoveDuplicates.java) | LeetCode 26: Remove Duplicates from Sorted Array |
 | [`MissingNumber.java`](Arrays/MissingNumber.java) | LeetCode 268: Missing Number (XOR / Sum Formula) |
 | [`SingleNumber.java`](Arrays/SingleNumber.java) | LeetCode 136: Single Number (Bit Manipulation) |
 | [`MaxConsecutiveOnes.java`](Arrays/MaxConsecutiveOnes.java) | LeetCode 485: Max Consecutive Ones |
@@ -128,17 +133,18 @@ data-structures-and-algorithms-java/
 </details>
 
 <details open>
-<summary><b>🔗 Linked Lists (15 Solutions) — <a href="LinkedList/README.md">View Topic Guide</a></b></summary>
+<summary><b>🔗 Linked Lists (15 Files) — <a href="LinkedList/README.md">View Topic Guide</a></b></summary>
 <br>
 
 | Problem / File | Concept / LeetCode Equivalent |
 |---|---|
+| [`ListNode.java`](LinkedList/ListNode.java) | Singly Linked List Node definition |
 | [`ReverseLinkedList.java`](LinkedList/ReverseLinkedList.java) | LeetCode 206: Reverse Linked List (Iterative) |
 | [`ReverseByK.java`](LinkedList/ReverseByK.java) | LeetCode 25: Reverse Nodes in k-Group |
 | [`RotateList.java`](LinkedList/RotateList.java) | LeetCode 61: Rotate List |
 | [`DetectLoop.java`](LinkedList/DetectLoop.java) | LeetCode 141: Linked List Cycle (Floyd's Tortoise & Hare) |
 | [`DetectLoopII.java`](LinkedList/DetectLoopII.java) | LeetCode 142: Linked List Cycle II (Find Entry Point) |
-| [`PalindromeLinkedList.java`](PalindromeLinkedList.java) | LeetCode 234: Palindrome Linked List |
+| [`PalindromeLinkedList.java`](LinkedList/PalindromeLinkedList.java) | LeetCode 234: Palindrome Linked List |
 | [`MergeLinkedList.java`](LinkedList/MergeLinkedList.java) | LeetCode 21: Merge Two Sorted Lists |
 | [`AddTwoNumbers.java`](LinkedList/AddTwoNumbers.java) | LeetCode 2: Add Two Numbers |
 | [`RemoveNthFromEnd.java`](LinkedList/RemoveNthFromEnd.java) | LeetCode 19: Remove Nth Node From End of List |
@@ -151,26 +157,41 @@ data-structures-and-algorithms-java/
 </details>
 
 <details open>
-<summary><b>🌳 Binary Trees & Graphs (15 Solutions) — <a href="Trees/README.md">View Topic Guide</a></b></summary>
+<summary><b>🌳 Binary Trees & Graphs (30 Files: 18 Implemented, 12 Placeholders) — <a href="Trees/README.md">View Topic Guide</a></b></summary>
 <br>
 
-| Problem / File | Concept / LeetCode Equivalent |
-|---|---|
-| [`TreeNode.java`](Trees/TreeNode.java) | Binary Tree Node class definition |
-| [`Main.java`](Trees/Main.java) | Tree construction & Traversal Drivers |
-| [`InorderTraversal.java`](Trees/InorderTraversal.java) | LeetCode 94: Binary Tree Inorder Traversal |
-| [`PostorderTraversal.java`](Trees/PostorderTraversal.java) | LeetCode 145: Binary Tree Postorder Traversal |
-| [`MaximumDepthOfTree.java`](Trees/MaximumDepthOfTree.java) | LeetCode 104: Maximum Depth of Binary Tree |
-| [`MaxPathSum.java`](Trees/MaxPathSum.java) | LeetCode 124: Binary Tree Maximum Path Sum |
-| [`LowestCommonAncestor.java`](Trees/LowestCommonAncestor.java) | LeetCode 236: Lowest Common Ancestor (LCA) |
-| [`KthSmallestBST.java`](Trees/KthSmallestBST.java) | LeetCode 230: Kth Smallest Element in a BST |
-| [`DeleteNodeBST.java`](Trees/DeleteNodeBST.java) | LeetCode 450: Delete Node in a BST |
-| [`SearchBST.java`](Trees/SearchBST.java) | LeetCode 700: Search in a Binary Search Tree |
-| [`NaryTreePreorder.java`](Trees/NaryTreePreorder.java) | LeetCode 589: N-ary Tree Preorder Traversal |
-| [`NaryTreeLevelOrder.java`](Trees/NaryTreeLevelOrder.java) | LeetCode 429: N-ary Tree Level Order Traversal |
-| [`NumberOfIslands.java`](Trees/NumberOfIslands.java) | LeetCode 200: Number of Islands (Grid DFS) |
-| [`NumberOfProvinces.java`](Trees/NumberOfProvinces.java) | LeetCode 547: Number of Provinces (Graph DFS) |
-| [`NumWaysSameBST.java`](Trees/NumWaysSameBST.java) | LeetCode 1569: Number of Ways to Reorder Array to Get Same BST |
+| Problem / File | Concept / LeetCode Equivalent | Status |
+|---|---|:---:|
+| [`TreeNode.java`](Trees/TreeNode.java) | Binary Tree Node class definition | Implemented |
+| [`Main.java`](Trees/Main.java) | Tree construction & Traversal Drivers | Implemented |
+| [`InorderTraversal.java`](Trees/InorderTraversal.java) | LeetCode 94: Binary Tree Inorder Traversal | Implemented |
+| [`PostorderTraversal.java`](Trees/PostorderTraversal.java) | LeetCode 145: Binary Tree Postorder Traversal | Implemented |
+| [`IterativePreorder.java`](Trees/IterativePreorder.java) | Iterative N-ary Tree Preorder Traversal | Implemented |
+| [`MaximumDepthOfTree.java`](Trees/MaximumDepthOfTree.java) | LeetCode 104: Maximum Depth of Binary Tree | Implemented |
+| [`MaxPathSum.java`](Trees/MaxPathSum.java) | LeetCode 124: Binary Tree Maximum Path Sum | Implemented |
+| [`LowestCommonAncestor.java`](Trees/LowestCommonAncestor.java) | LeetCode 236: Lowest Common Ancestor (LCA) | Implemented |
+| [`TotalNumberNodes.java`](Trees/TotalNumberNodes.java) | Count Total Nodes in a Binary Tree | Implemented |
+| [`NumberofLeafNodes.java`](Trees/NumberofLeafNodes.java) | Count Leaf Nodes in a Binary Tree | Implemented |
+| [`KthSmallestBST.java`](Trees/KthSmallestBST.java) | LeetCode 230: Kth Smallest Element in a BST | Implemented |
+| [`DeleteNodeBST.java`](Trees/DeleteNodeBST.java) | LeetCode 450: Delete Node in a BST | Implemented |
+| [`SearchBST.java`](Trees/SearchBST.java) | LeetCode 700: Search in a Binary Search Tree | Implemented |
+| [`NaryTreePreorder.java`](Trees/NaryTreePreorder.java) | LeetCode 589: N-ary Tree Preorder Traversal | Implemented |
+| [`NaryTreeLevelOrder.java`](Trees/NaryTreeLevelOrder.java) | LeetCode 429: N-ary Tree Level Order Traversal | Implemented |
+| [`NumberOfIslands.java`](Trees/NumberOfIslands.java) | LeetCode 200: Number of Islands (Grid DFS) | Implemented |
+| [`NumberOfProvinces.java`](Trees/NumberOfProvinces.java) | LeetCode 547: Number of Provinces (Graph DFS) | Implemented |
+| [`NumWaysSameBST.java`](Trees/NumWaysSameBST.java) | LeetCode 1569: Number of Ways to Reorder Array to Get Same BST | Implemented |
+| [`BalancedBinaryTree.java`](Trees/BalancedBinaryTree.java) | LeetCode 110: Balanced Binary Tree | Placeholder |
+| [`DiametreOFBinaryTree.java`](Trees/DiametreOFBinaryTree.java) | LeetCode 543: Diameter of Binary Tree | Placeholder |
+| [`InvertTree.java`](Trees/InvertTree.java) | LeetCode 226: Invert Binary Tree | Placeholder |
+| [`iterativeInorder.java`](Trees/iterativeInorder.java) | LeetCode 94: Iterative Binary Tree Inorder Traversal | Placeholder |
+| [`iterativePostorder.java`](Trees/iterativePostorder.java) | LeetCode 145: Iterative Binary Tree Postorder Traversal | Placeholder |
+| [`SameTree.java`](Trees/SameTree.java) | LeetCode 100: Same Tree | Placeholder |
+| [`SymmetricTree.java`](Trees/SymmetricTree.java) | LeetCode 101: Symmetric Tree | Placeholder |
+| [`SearchAnElement.java`](Trees/SearchAnElement.java) | Search an Element in a Binary Tree | Placeholder |
+| [`maxElement.java`](Trees/maxElement.java) | Maximum Element in a Binary Tree | Placeholder |
+| [`MaxElementAtLevel.java`](Trees/MaxElementAtLevel.java) | Maximum Element at Each Level | Placeholder |
+| [`MinElementAtLevel.java`](Trees/MinElementAtLevel.java) | Minimum Element at Each Level | Placeholder |
+| [`SumofLeafNodes.java`](Trees/SumofLeafNodes.java) | Sum of Leaf Nodes | Placeholder |
 
 </details>
 
@@ -203,7 +224,7 @@ data-structures-and-algorithms-java/
 | Problem / File | Concept / Description |
 |---|---|
 | [`StackArray.java`](Stack/StackArray.java) | Stack implementation from scratch using dynamic arrays |
-| [`StackLinkedList.java`](StackLinkedList.java) | Stack implementation from scratch using Linked List nodes |
+| [`StackLinkedList.java`](Stack/StackLinkedList.java) | Stack implementation from scratch using Linked List nodes |
 | [`ValidParentheses.java`](Stack/ValidParentheses.java) | LeetCode 20: Valid Parentheses / Bracket Matching |
 | [`NextGreater.java`](Stack/NextGreater.java) | LeetCode 496: Next Greater Element using Monotonic Stack |
 | [`MinStack.java`](Stack/MinStack.java) | LeetCode 155: Min Stack (O(1) minimum retrieval) |
@@ -266,12 +287,25 @@ data-structures-and-algorithms-java/
 </details>
 
 <details open>
-<summary><b>🗄️ Database (1 Solution)</b></summary>
+<summary><b>🧠 Dynamic Programming (3 Solutions)</b></summary>
+<br>
+
+| Problem / File | Concept / Source |
+|---|---|
+| [`CountWays.java`](Dynamic%20Programming/CountWays.java) | Climbing Stairs / Count Ways to Reach the Nth Stair |
+| [`MinEneryjump.java`](Dynamic%20Programming/MinEneryjump.java) | Frog Jump / Minimum Energy Jump (GFG Memoization) |
+| [`nthFibonacci.java`](Dynamic%20Programming/nthFibonacci.java) | N-th Fibonacci Number (Bottom-up Tabulation) |
+
+</details>
+
+<details open>
+<summary><b>🗄️ Database & Graphs (2 Solutions)</b></summary>
 <br>
 
 | Problem / File | Concept / LeetCode Equivalent |
 |---|---|
 | [`DuplicateEmails.sql`](Database/DuplicateEmails.sql) | LeetCode 182: Duplicate Emails (SQL `GROUP BY` & `HAVING`) |
+| [`alien_dictionary.java`](alien_dictionary.java) | Alien Dictionary (Topological Sort via Kahn's Algorithm) |
 
 </details>
 
@@ -297,16 +331,18 @@ javac Arrays/TwoSum.java
 java Arrays.TwoSum
 ```
 
-### 2. Packaged Programs (e.g., Heaps, Queue, Stack)
+### 2. Packaged Programs (e.g., Heaps, Queue, Stack, Trees)
 Files inside directories with package declarations should be compiled and executed from the repository root:
 ```bash
 # Compile
 javac heaps/MinHeap.java
 javac Queue/QueueArray.java
+javac Trees/Main.java
 
 # Run
 java heaps.MinHeap
 java Queue.QueueArray
+java Trees.Main
 ```
 
 ---
@@ -317,10 +353,11 @@ java Queue.QueueArray
 - [x] Singly Linked List operations, reversals, rotations, and cycle detection
 - [x] Stack applications (LIFO, monotonic patterns, stock span)
 - [x] Queue applications (FIFO, sliding window, stream processing, two-stack design)
-- [x] Binary Trees and common traversals (DFS, BFS, LCA, BST)
+- [x] Binary Trees and common traversals (DFS, BFS, Iterative, LCA, BST)
 - [x] Binary Heaps from scratch, Heapify, and Heap Sort
 - [x] Classic Backtracking (N-Queens, Sudoku, Subsets, Permutations)
 - [x] Graph Algorithms (Number of Islands, Number of Provinces, Alien Dictionary)
+- [ ] Dynamic Programming (1D, 2D, Knapsack, LCS — *In Progress*)
 
 ---
 
