@@ -40,10 +40,11 @@ class ListNode {
 
 ---
 
-## 📂 Files & Solutions (15 Solutions)
+## 📂 Files & Solutions (15 Files)
 
 | File | Problem Description | LeetCode | Time Complexity | Space Complexity |
 |---|---|:---:|:---:|:---:|
+| [`ListNode.java`](ListNode.java) | Singly Linked List Node definition | Core DSA | - | - |
 | [`ReverseLinkedList.java`](ReverseLinkedList.java) | Reverse Linked List (Iterative 3-pointer) | LeetCode 206 | $O(N)$ | $O(1)$ |
 | [`ReverseByK.java`](ReverseByK.java) | Reverse Nodes in k-Group | LeetCode 25 | $O(N)$ | $O(1)$ |
 | [`RotateList.java`](RotateList.java) | Rotate List to the right by k places | LeetCode 61 | $O(N)$ | $O(1)$ |

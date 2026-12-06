@@ -28,7 +28,7 @@ Heaps are typically represented using arrays or dynamic lists (`ArrayList`), whe
 
 ---
 
-## 📂 Files & Implementations
+## 📂 Files & Implementations (9 Solutions)
 
 | File | Description | Time Complexity |
 |---|---|---|
@@ -40,6 +40,7 @@ Heaps are typically represented using arrays or dynamic lists (`ArrayList`), whe
 | [`BuildHeap.java`](BuildHeap.java) | Building a Max Heap from an arbitrary array starting from index `(N/2 - 1)` | $O(N)$ |
 | [`HeapSort.java`](HeapSort.java) | In-place Heap Sort algorithm in ascending order using Max Heap | $O(N \log N)$ |
 | [`KLargestElements.java`](KLargestElements.java) | Finding the $K$ largest elements in an array using a Min Heap | $O(N \log K)$ |
+| [`KthLargestElementInArray.java`](KthLargestElementInArray.java) | LeetCode 215: Kth Largest Element in an Array via Min Heap | $O(N \log K)$ |
 
 ---
 

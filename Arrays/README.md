@@ -22,11 +22,18 @@ This folder contains my solutions and practice problems on **Arrays and Matrix M
 
 ---
 
-## 📂 Problem Index (51 Solutions)
+## 📂 Problem Index (58 Solutions)
 
 | Problem / File | Concept | LeetCode / Source | Time Complexity | Space Complexity |
 |---|---|:---:|:---:|:---:|
 | [`TwoSum.java`](TwoSum.java) | Hash Map complement search | LeetCode 1 | $O(N)$ | $O(N)$ |
+| [`ContainerWithMostWater.java`](ContainerWithMostWater.java) | Two Pointers area maximization | LeetCode 11 | $O(N)$ | $O(1)$ |
+| [`ContainsDuplicate.java`](ContainsDuplicate.java) | HashSet duplicate detection | LeetCode 217 | $O(N)$ | $O(N)$ |
+| [`IntersectionOfTwoArrays.java`](IntersectionOfTwoArrays.java) | Unique intersection using HashSet | LeetCode 349 | $O(N + M)$ | $O(N + M)$ |
+| [`IntersectionOfTwoArraysII.java`](IntersectionOfTwoArraysII.java) | Frequency map array intersection | LeetCode 350 | $O(N + M)$ | $O(\min(N, M))$ |
+| [`KDiffPairs.java`](KDiffPairs.java) | Frequency map k-diff pair counting | LeetCode 532 | $O(N)$ | $O(N)$ |
+| [`BinarySearch.java`](BinarySearch.java) | Standard iterative binary search | LeetCode 704 | $O(\log N)$ | $O(1)$ |
+| [`NumberOf1Bits.java`](NumberOf1Bits.java) | Brian Kernighan's bit counting | LeetCode 191 | $O(k)$ | $O(1)$ |
 | [`MaximumSubarray.java`](MaximumSubarray.java) | Kadane's Algorithm (Max Subarray) | LeetCode 53 | $O(N)$ | $O(1)$ |
 | [`MaximumSubarraySum.java`](MaximumSubarraySum.java) | Subarray sum evaluation | Core DSA | $O(N^2)$ brute | $O(1)$ |
 | [`MaxProduct.java`](MaxProduct.java) | Maximum product subarray | LeetCode 152 | $O(N)$ | $O(N)$ |

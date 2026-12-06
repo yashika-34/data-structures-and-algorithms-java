@@ -19,12 +19,13 @@ This folder contains my solutions and practice problems on **String Manipulation
 
 ---
 
-## 📂 Problem Index (13 Solutions)
+## 📂 Problem Index (14 Solutions)
 
 | File | Problem Description | LeetCode | Time Complexity | Space Complexity |
 |---|---|:---:|:---:|:---:|
 | [`ValidAnagrams.java`](ValidAnagrams.java) | Valid Anagram using 26-char frequency counting | LeetCode 242 | $O(N)$ | $O(1)$ |
 | [`ValidPalindrome.java`](ValidPalindrome.java) | Valid Palindrome using two-pointer verification | LeetCode 125 | $O(N)$ | $O(1)$ |
+| [`LongestPalindromicSubstring.java`](LongestPalindromicSubstring.java) | Longest Palindromic Substring (Expand Around Center) | LeetCode 5 | $O(N^2)$ | $O(1)$ |
 | [`ReverseString.java`](ReverseString.java) | Reverse String (Two Pointers in-place) | LeetCode 344 | $O(N)$ | $O(1)$ |
 | [`ReverseWords.java`](ReverseWords.java) | Reverse Words in a String | LeetCode 151 | $O(N)$ | $O(N)$ |
 | [`ReverseInteger.java`](ReverseInteger.java) | Reverse Integer with overflow handling | LeetCode 7 | $O(\log_{10} X)$ | $O(1)$ |
