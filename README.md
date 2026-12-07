@@ -2,8 +2,8 @@
 
 <p align="center">
   <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java" />
-  <img src="https://img.shields.io/badge/Problems%20Solved-156-brightgreen?style=for-the-badge" alt="Problems Solved" />
-  <img src="https://img.shields.io/badge/LeetCode%20Solved-111-FFA116?style=for-the-badge&logo=leetcode&logoColor=white" alt="LeetCode Solved" />
+  <img src="https://img.shields.io/badge/Problems%20Solved-167-brightgreen?style=for-the-badge" alt="Problems Solved" />
+  <img src="https://img.shields.io/badge/LeetCode%20Solved-122-FFA116?style=for-the-badge&logo=leetcode&logoColor=white" alt="LeetCode Solved" />
   <img src="https://img.shields.io/badge/Topics-10-blue?style=for-the-badge" alt="Topics" />
   <img src="https://img.shields.io/badge/Architecture-Modular%20Guides-purple?style=for-the-badge" alt="Modular Architecture" />
   <img src="https://img.shields.io/badge/License-MIT-yellow?style=for-the-badge" alt="License" />
@@ -20,18 +20,18 @@ Every core topic folder contains its own dedicated technical study guide and pro
 
 | Topic | Directory | Files | Documentation | Key Highlights |
 |:---|:---:|:---:|:---:|:---|
-| 📦 **Arrays** | [`Arrays/`](./Arrays) | 58 | [📖 View Documentation](./Arrays/README.md) | Two Pointers, Sliding Window, Prefix Sums, Kadane's |
+| 📦 **Arrays** | [`Arrays/`](./Arrays) | 60 | [📖 View Documentation](./Arrays/README.md) | Two Pointers, Sliding Window, Prefix Sums, Kadane's |
 | 🔗 **Linked Lists** | [`LinkedList/`](./LinkedList) | 15 | [📖 View Documentation](./LinkedList/README.md) | Floyd's Cycle, k-Group Reversal, Merging & Two Pointers |
 | 🌳 **Trees & Graphs** | [`Trees/`](./Trees) | 30 | [📖 View Documentation](./Trees/README.md) | DFS/BFS Traversals, Iterative Traversals, LCA, BST, Islands |
-| 🔤 **Strings** | [`Strings/`](./Strings) | 14 | [📖 View Documentation](./Strings/README.md) | Anagrams, String Parsing, Sliding Window, Palindromes |
+| 🔤 **Strings** | [`Strings/`](./Strings) | 15 | [📖 View Documentation](./Strings/README.md) | Anagrams, String Parsing, Sliding Window, Palindromes |
 | 📚 **Stack** | [`Stack/`](./Stack) | 10 | [📖 View Documentation](./Stack/README.md) | Monotonic Stack, Infix/Postfix, Bracket Matching, Stock Span |
 | 🚶‍♂️ **Queue** | [`Queue/`](./Queue) | 9 | [📖 View Documentation](./Queue/README.md) | FIFO Operations, Circular Arrays, Sliding Window, Stream Processing |
 | ⛰️ **Heaps** | [`heaps/`](./heaps) | 9 | [📖 View Documentation](./heaps/README.md) | Min/Max Heap, Heap Sort, Heapify, Kth Largest Element |
 | 🔄 **Recursion** | [`recursion/`](./recursion) | 6 | [📖 View Documentation](./recursion/README.md) | Backtracking, N-Queens, Sudoku Solver, Subsets, Permutations |
 | 🧠 **Dynamic Programming** | [`Dynamic Programming/`](./Dynamic%20Programming) | 3 | [📖 View Documentation](./Dynamic%20Programming/README.md) | Memoization, Tabulation, Climbing Stairs, Frog Jump |
-| 🗄️ **Database** | [`Database/`](./Database) | 1 | [📖 View Query](./Database/DuplicateEmails.sql) | SQL Aggregation & Grouping |
+| 🗄️ **Database** | [`Database/`](./Database) | 9 | [📖 View Documentation](./Database/README.md) | SQL Joins, Subqueries, Grouping & Aggregation |
 | 🌐 **Root (Graphs)** | [`alien_dictionary.java`](./alien_dictionary.java) | 1 | - | Topological Sort (Kahn's Algorithm) |
-| **Total** | | **156** | **9 Topic Guides** | |
+| **Total** | | **167** | **10 Topic Guides** | |
 
 ---
 
@@ -48,6 +48,7 @@ Each topic folder includes a standalone technical guide containing theory, core 
 - [**⛰️ Heaps Documentation**](./heaps/README.md): Complete binary tree array indexing, Min/Max Heap from scratch, and Heap Sort.
 - [**🔄 Recursion Documentation**](./recursion/README.md): State-space decision trees and standard backtracking templates (N-Queens, Sudoku).
 - [**🧠 Dynamic Programming Documentation**](./Dynamic%20Programming/README.md): Top-down memoization and bottom-up tabulation patterns.
+- [**🗄️ Database (SQL) Documentation**](./Database/README.md): Joins, subqueries, self-joins, and aggregations for LeetCode SQL.
 
 ---
 
@@ -55,16 +56,16 @@ Each topic folder includes a standalone technical guide containing theory, core 
 
 ```text
 data-structures-and-algorithms-java/
-├── Arrays/               # 58 problems + README.md (Two Pointers, Prefix Sums, Kadane's, Sliding Window)
+├── Arrays/               # 60 problems + README.md (Two Pointers, Prefix Sums, Kadane's, Sliding Window)
 ├── LinkedList/           # 15 files    + README.md (Cycle Detection, Reversals, Rotations)
 ├── Trees/                # 30 problems + README.md (DFS/BFS, Iterative Traversals, BST, Grid DFS)
-├── Strings/              # 14 problems + README.md (Anagrams, Palindromes, Sliding Window, Character Replacement)
+├── Strings/              # 15 problems + README.md (Anagrams, Palindromes, Sliding Window, Greedy)
 ├── Stack/                # 10 problems + README.md (Monotonic Stack, Infix/Postfix, Stock Span)
 ├── Queue/                # 9 problems  + README.md (FIFO, Sliding Window, Queue via Stacks)
 ├── heaps/                # 9 problems  + README.md (Min/Max Heap, Heap Sort, Kth Largest)
 ├── recursion/            # 6 problems  + README.md (N-Queens, Sudoku, Subsets, Permutations)
 ├── Dynamic Programming/  # 3 problems  + README.md (Count Ways, Frog Jump, N-th Fibonacci)
-├── Database/             # 1 SQL query (LeetCode 182)
+├── Database/             # 9 SQL queries + README.md (Joins, Subqueries, Grouping)
 ├── alien_dictionary.java # Alien Dictionary (Topological Sort)
 └── README.md             # Main showcase & centralized problem index
 ```
@@ -74,12 +75,14 @@ data-structures-and-algorithms-java/
 ## 📑 Problem Index
 
 <details open>
-<summary><b>📦 Arrays (58 Solutions) — <a href="Arrays/README.md">View Topic Guide</a></b></summary>
+<summary><b>📦 Arrays (60 Solutions) — <a href="Arrays/README.md">View Topic Guide</a></b></summary>
 <br>
 
 | Problem / File | Concept / LeetCode Equivalent |
 |---|---|
 | [`TwoSum.java`](Arrays/TwoSum.java) | LeetCode 1: Two Sum (Hash Map / Two Pointers) |
+| [`ThreeSum.java`](Arrays/ThreeSum.java) | LeetCode 15: 3Sum (Sorting + Two Pointers) |
+| [`FourSum.java`](Arrays/FourSum.java) | LeetCode 18: 4Sum (Sorting + Two Pointers) |
 | [`ContainerWithMostWater.java`](Arrays/ContainerWithMostWater.java) | LeetCode 11: Container With Most Water (Two Pointers) |
 | [`ContainsDuplicate.java`](Arrays/ContainsDuplicate.java) | LeetCode 217: Contains Duplicate (HashSet) |
 | [`IntersectionOfTwoArrays.java`](Arrays/IntersectionOfTwoArrays.java) | LeetCode 349: Intersection of Two Arrays (HashSet) |
@@ -204,7 +207,7 @@ data-structures-and-algorithms-java/
 </details>
 
 <details open>
-<summary><b>🔤 Strings (14 Solutions) — <a href="Strings/README.md">View Topic Guide</a></b></summary>
+<summary><b>🔤 Strings (15 Solutions) — <a href="Strings/README.md">View Topic Guide</a></b></summary>
 <br>
 
 | Problem / File | Concept / LeetCode Equivalent |
@@ -212,6 +215,7 @@ data-structures-and-algorithms-java/
 | [`ValidAnagrams.java`](Strings/ValidAnagrams.java) | LeetCode 242: Valid Anagram (Frequency Array) |
 | [`ValidPalindrome.java`](Strings/ValidPalindrome.java) | LeetCode 125: Valid Palindrome (Two Pointers) |
 | [`LongestPalindromicSubstring.java`](Strings/LongestPalindromicSubstring.java) | LeetCode 5: Longest Palindromic Substring (Expand Around Center) |
+| [`MinFoodBucketsHamsters.java`](Strings/MinFoodBucketsHamsters.java) | LeetCode 2086: Minimum Number of Food Buckets to Feed the Hamsters |
 | [`ReverseString.java`](Strings/ReverseString.java) | LeetCode 344: Reverse String (In-place) |
 | [`ReverseWords.java`](Strings/ReverseWords.java) | LeetCode 151: Reverse Words in a String |
 | [`ReverseInteger.java`](Strings/ReverseInteger.java) | LeetCode 7: Reverse Integer (Overflow checking) |
@@ -309,12 +313,20 @@ data-structures-and-algorithms-java/
 </details>
 
 <details open>
-<summary><b>🗄️ Database & Graphs (2 Solutions)</b></summary>
+<summary><b>🗄️ Database & Graphs (10 Solutions) — <a href="Database/README.md">View Database Guide</a></b></summary>
 <br>
 
 | Problem / File | Concept / LeetCode Equivalent |
 |---|---|
+| [`CombineTwoTables.sql`](Database/CombineTwoTables.sql) | LeetCode 175: Combine Two Tables (`LEFT JOIN`) |
+| [`SecondHighestSalary.sql`](Database/SecondHighestSalary.sql) | LeetCode 176: Second Highest Salary (Subquery) |
+| [`ConsecutiveNumbers.sql`](Database/ConsecutiveNumbers.sql) | LeetCode 180: Consecutive Numbers (Self-Join) |
+| [`EmployeesEarningMoreThanManagers.sql`](Database/EmployeesEarningMoreThanManagers.sql) | LeetCode 181: Employees Earning More Than Their Managers |
 | [`DuplicateEmails.sql`](Database/DuplicateEmails.sql) | LeetCode 182: Duplicate Emails (SQL `GROUP BY` & `HAVING`) |
+| [`CustomersWhoNeverOrder.sql`](Database/CustomersWhoNeverOrder.sql) | LeetCode 183: Customers Who Never Order (`LEFT JOIN` + `IS NULL`) |
+| [`DeleteDuplicateEmails.sql`](Database/DeleteDuplicateEmails.sql) | LeetCode 196: Delete Duplicate Emails (Self-Join `DELETE`) |
+| [`CustomerLargestOrders.sql`](Database/CustomerLargestOrders.sql) | LeetCode 586: Customer Placing the Largest Number of Orders |
+| [`CustomerVisitedNoTransactions.sql`](Database/CustomerVisitedNoTransactions.sql) | LeetCode 1581: Customer Who Visited but Did Not Make Any Transactions |
 | [`alien_dictionary.java`](alien_dictionary.java) | Alien Dictionary (Topological Sort via Kahn's Algorithm) |
 
 </details>
