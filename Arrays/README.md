@@ -22,11 +22,13 @@ This folder contains my solutions and practice problems on **Arrays and Matrix M
 
 ---
 
-## 📂 Problem Index (58 Solutions)
+## 📂 Problem Index (60 Solutions)
 
 | Problem / File | Concept | LeetCode / Source | Time Complexity | Space Complexity |
 |---|---|:---:|:---:|:---:|
 | [`TwoSum.java`](TwoSum.java) | Hash Map complement search | LeetCode 1 | $O(N)$ | $O(N)$ |
+| [`ThreeSum.java`](ThreeSum.java) | Sorting + Two Pointers triplet search | LeetCode 15 | $O(N^2)$ | $O(1)$ aux |
+| [`FourSum.java`](FourSum.java) | Sorting + Two Pointers quadruplet search | LeetCode 18 | $O(N^3)$ | $O(1)$ aux |
 | [`ContainerWithMostWater.java`](ContainerWithMostWater.java) | Two Pointers area maximization | LeetCode 11 | $O(N)$ | $O(1)$ |
 | [`ContainsDuplicate.java`](ContainsDuplicate.java) | HashSet duplicate detection | LeetCode 217 | $O(N)$ | $O(N)$ |
 | [`IntersectionOfTwoArrays.java`](IntersectionOfTwoArrays.java) | Unique intersection using HashSet | LeetCode 349 | $O(N + M)$ | $O(N + M)$ |
